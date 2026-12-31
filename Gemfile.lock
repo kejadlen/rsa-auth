@@ -6,8 +6,8 @@ GEM
     pry (0.14.1)
       coderay (~> 1.1)
       method_source (~> 1.0)
-    rack (3.0.4.1)
-    roda (3.63.0)
+    rack (3.2.9)
+    roda (3.111.0)
       rack
 
 PLATFORMS
